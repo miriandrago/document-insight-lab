@@ -1,0 +1,5 @@
+SYNTHETIC CASE STUDY — NOT AN INSTITUTIONAL DOCUMENT
+The fictional Atlas Mobility team reviews operational risk every Friday.
+Analysts record incident categories, potential severity and mitigation owners in a shared review log.
+A decision is escalated when the potential severity is high or a mitigation owner is not assigned.
+Each monthly review compares the number of unresolved items with the previous month.
