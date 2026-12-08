@@ -1,0 +1,4 @@
+SYNTHETIC CASE STUDY — NOT REAL CUSTOMER INFORMATION
+The fictional Nova Service unit monitors customer support response times using a weekly dashboard.
+Its team investigates unusual increases in waiting time by comparing request volumes and available staff capacity.
+A follow-up meeting records the proposed action, the responsible person and a review date.
